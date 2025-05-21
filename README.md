@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
  # UWI API
 
 ## Service Endpoints
@@ -83,14 +83,14 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
-git remote add origin https://gitlab.com/bl2b/lending-api.git
+git remote add origin https://gitlab.com/bl2b/uwi-api.git
 git branch -M main
 git push -uf origin main
 ```
 
 ## Integrate with your tools
 
-- [ ] [Set up project integrations](https://gitlab.com/bl2b/lending-api/-/settings/integrations)
+- [ ] [Set up project integrations](https://gitlab.com/bl2b/uwi-api/-/settings/integrations)
 
 ## Collaborate with your team
 
@@ -158,4 +158,3 @@ For open source projects, say how it is licensed.
 
 ## Project status
 If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
->>>>>>> 3ac6224d594532261988a485dd08c0179c838af3
